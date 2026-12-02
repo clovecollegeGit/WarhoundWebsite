@@ -1,0 +1,629 @@
+:root {
+    --bg: #191612;
+    --panel: #252017;
+    --line: #454442;
+    --text: #D6D0C6;
+    --muted: #A49B8D;
+    --accent: #7B3306;
+    --accent-light: #C36A22;
+
+    --dark: #120A04;
+    --metal: #2D2924;
+    --bronze: #462C1A;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 175px;
+    height: 100vh;
+    background: var(--dark);
+    border-right: 3px solid var(--line);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 12px;
+    z-index: 10;
+}
+
+.sidebar-logo {
+    text-align: center;
+    padding: 20px 10px;
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 20px;
+}
+
+.sidebar-logo img {
+    width: 140px;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.sidebar nav {
+    width: 100%;
+    display: grid;
+    gap: 10px;
+}
+
+.sidebar nav a {
+    text-align: center;
+    text-decoration: none;
+    color: var(--text);
+    border: 2px solid var(--line);
+    padding: 10px 5px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: 0.2s;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active {
+    border-color: var(--accent);
+    background: #332116;
+    color: var(--accent-light);
+}
+
+.sidebar-footer {
+    margin-top: auto;
+    color: #776F63;
+    font-size: 11px;
+    text-align: center;
+}
+
+
+main {
+    margin-left: 175px;
+    min-height: 100vh;
+}
+
+.container {
+    width: min(1180px, calc(100% - 55px));
+    margin: auto;
+    padding: 35px 0 50px;
+}
+
+.home-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: 0 auto 20px;
+}
+
+.home-logo img {
+    display: block;
+    width: 250px;
+    max-width: 80%;
+    height: auto;
+    object-fit: contain;
+}
+
+.hero {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.hero h1 {
+    font-size: clamp(30px, 5vw, 55px);
+    margin: 5px 0;
+    letter-spacing: 3px;
+}
+
+.hero p {
+    color: var(--muted);
+}
+
+.eyebrow {
+    color: var(--accent-light);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.banner {
+    border: 2px solid var(--accent);
+    background: linear-gradient(100deg, #2D2924, #191612);
+    text-align: center;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+.banner h2 {
+    color: var(--accent-light);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.grid-two {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    margin-bottom: 25px;
+}
+
+.panel {
+    background: var(--panel);
+    border: 2px solid var(--line);
+    padding: 23px;
+    margin-bottom: 22px;
+}
+
+.panel h2 {
+    color: var(--accent-light);
+    font-size: 21px;
+}
+
+.panel h3 {
+    color: var(--accent-light);
+}
+
+.panel p,
+.panel li {
+    color: var(--muted);
+}
+
+.section {
+    margin-top: 30px;
+}
+
+.section-heading {
+    margin-bottom: 20px;
+}
+
+.button {
+    display: inline-block;
+    background: var(--accent);
+    color: #F0E5D5;
+    padding: 10px 17px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+    border: 2px solid var(--accent);
+    transition: 0.2s;
+}
+
+.button:hover {
+    background: transparent;
+    color: var(--accent-light);
+}
+
+.media-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 20px;
+    align-items: start;
+    margin: 25px 0;
+}
+
+.gallery-panel {
+    min-width: 0;
+    padding: 18px;
+}
+
+.media-viewer {
+    width: 100%;
+    height: 220px;
+    background: var(--dark);
+    border: 2px solid var(--line);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.media-viewer img,
+.media-viewer video {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.media-viewer [hidden] {
+    display: none;
+}
+
+.gallery-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-top: 12px;
+}
+
+.gallery-controls button {
+    background: var(--accent);
+    color: #F0E5D5;
+    border: 1px solid var(--accent);
+    padding: 7px 12px;
+    font-size: 11px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.gallery-controls button:hover {
+    background: transparent;
+    color: var(--accent-light);
+}
+
+#mediaCounter {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.image-placeholder {
+    min-height: 240px;
+    border: 2px solid var(--line);
+    background: linear-gradient(135deg, #2D2924, #191612);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    color: var(--muted);
+}
+
+.element-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.element-card {
+    background: var(--panel);
+    border: 2px solid var(--line);
+    overflow: hidden;
+    transition: 0.2s;
+}
+
+.element-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-4px);
+}
+
+.element-image {
+    height: 230px;
+    background: var(--metal);
+    overflow: hidden;
+}
+
+.element-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.element-info {
+    padding: 20px;
+}
+
+.element-info h2 {
+    color: var(--accent-light);
+    margin: 5px 0;
+}
+
+.element-info p {
+    color: var(--muted);
+}
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.recruitment {
+    background: linear-gradient(100deg, #2D2924, #191612);
+    border: 2px solid var(--accent);
+    padding: 25px;
+    margin-top: 30px;
+    text-align: center;
+}
+
+.recruitment h2 {
+    color: var(--accent-light);
+}
+
+.calendar-section {
+    margin: 30px 0;
+}
+
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.calendar-header h2 {
+    color: var(--accent-light);
+    margin: 5px 0;
+}
+
+.calendar-header p {
+    color: var(--muted);
+}
+
+.calendar-controls {
+    display: flex;
+    gap: 8px;
+}
+
+.calendar-controls button {
+    background: var(--accent);
+    color: #F0E5D5;
+    border: 1px solid var(--accent);
+    padding: 8px 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.calendar-controls button:hover {
+    background: transparent;
+    color: var(--accent-light);
+}
+
+.calendar-panel {
+    background: var(--panel);
+    border: 2px solid var(--line);
+    padding: 20px;
+}
+
+.calendar-panel h3 {
+    color: var(--accent-light);
+    text-align: center;
+    margin: 0 0 18px;
+    font-size: 23px;
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 6px;
+}
+
+.calendar-weekdays {
+    margin-bottom: 8px;
+}
+
+.calendar-weekdays div {
+    text-align: center;
+    color: var(--accent-light);
+    font-size: 12px;
+    font-weight: bold;
+    padding: 8px 0;
+}
+
+.calendar-day {
+    min-height: 75px;
+    background: #191612;
+    border: 1px solid var(--line);
+    padding: 8px;
+    color: var(--text);
+    font-size: 13px;
+}
+
+.calendar-day.empty {
+    background: transparent;
+    border-color: transparent;
+}
+
+.calendar-day.operation-day {
+    background: #332116;
+    border: 2px solid var(--accent);
+}
+
+.calendar-day .day-number {
+    font-weight: bold;
+}
+
+.calendar-day .operation-label {
+    display: block;
+    color: var(--accent-light);
+    font-size: 10px;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.calendar-day.today {
+    outline: 2px solid var(--text);
+    outline-offset: -3px;
+}
+
+.calendar-legend {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: 18px;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.legend-operation {
+    width: 13px;
+    height: 13px;
+    background: #332116;
+    border: 2px solid var(--accent);
+}
+.faq-item {
+    border: 1px solid var(--line);
+    margin: 10px 0;
+}
+
+.faq-question {
+    width: 100%;
+    background: transparent;
+    color: var(--text);
+    text-align: left;
+    border: none;
+    padding: 15px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.faq-question:hover {
+    color: var(--accent-light);
+}
+
+.faq-answer {
+    display: none;
+    padding: 0 15px 15px;
+    color: var(--muted);
+}
+
+.faq-item.open .faq-answer,
+.faq-answer.show {
+    display: block;
+}
+
+
+footer {
+    border-top: 1px solid var(--line);
+    margin-top: 35px;
+    padding-top: 20px;
+    color: #776F63;
+    font-size: 13px;
+}
+
+#topButton[hidden] {
+    display: none;
+}
+
+@media (max-width: 760px) {
+
+    .sidebar {
+        position: sticky;
+        top: 0;
+        width: 100%;
+        height: auto;
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 10px;
+    }
+
+    .sidebar-logo {
+        padding: 0;
+        margin: 0;
+        border: none;
+    }
+
+    .sidebar-logo img {
+        width: 65px;
+    }
+
+    .sidebar nav {
+        width: auto;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        gap: 5px;
+    }
+
+    .sidebar nav a {
+        font-size: 10px;
+        padding: 6px;
+    }
+
+    .sidebar-footer {
+        display: none;
+    }
+
+    main {
+        margin-left: 0;
+    }
+
+    .container {
+        width: calc(100% - 30px);
+    }
+
+    .grid,
+    .grid-two,
+    .media-grid,
+    .element-grid,
+    .steps {
+        grid-template-columns: 1fr;
+    }
+
+    .media-viewer {
+        height: 180px;
+    }
+
+    .home-logo img {
+        width: 190px;
+    }
+
+    .calendar-panel {
+        padding: 10px;
+    }
+
+    .calendar-grid {
+        gap: 3px;
+    }
+
+    .calendar-day {
+        min-height: 55px;
+        padding: 4px;
+        font-size: 11px;
+    }
+
+    .calendar-day .operation-label {
+        font-size: 8px;
+        margin-top: 5px;
+    }
+
+    .calendar-weekdays div {
+        font-size: 10px;
+    }
+
+    .calendar-header {
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 430px) {
+
+    .sidebar nav a {
+        font-size: 9px;
+        padding: 5px;
+    }
+
+    .sidebar-logo img {
+        width: 50px;
+    }
+
+    .gallery-controls {
+        gap: 10px;
+    }
+
+    .gallery-controls button {
+        padding: 6px 9px;
+    }
+}

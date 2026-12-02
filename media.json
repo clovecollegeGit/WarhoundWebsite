@@ -1,0 +1,29 @@
+{
+    "media": [
+        {
+            "type": "image",
+            "src": "media/screenshots/Image1.png",
+            "description": "Warhound operation screenshot"
+        },
+        {
+            "type": "image",
+            "src": "media/screenshots/Image2.png",
+            "description": "Warhound team deployment"
+        },
+        {
+            "type": "image",
+            "src": "media/screenshots/OrcaAura.png",
+            "description": "Warhound field operations"
+        },
+        {
+            "type": "video",
+            "src": "media/clips/Saclos jet.mp4",
+            "description": "Warhound gameplay footage"
+        },
+        {
+            "type": "video",
+            "src": "media/clips/clip2.mp4",
+            "description": "Warhound convoy operation"
+        }
+    ]
+}

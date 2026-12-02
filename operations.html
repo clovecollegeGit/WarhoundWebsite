@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Warhound | Operations</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="sidebar">
+     <div class="sidebar-logo">
+    <img src="images/WarhoundLogo.png" alt="Warhound Unit Logo">
+</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a class="active" href="operations.html">Operations</a>
+        <a href="elements.html">Elements</a>
+        <a href="join.html">Join</a>
+    </nav>
+
+    <p class="sidebar-footer">WARHOUND<br>ARMA UNIT</p>
+</header>
+
+<main>
+<div class="container">
+
+    <section class="hero">
+        <p class="eyebrow">PLANNING & ACTIVITY</p>
+        <h1>OPERATIONS</h1>
+        <p>Announcements and events.</p>
+    </section>
+
+    <section class="banner">
+        <h2>MISSION READY</h2>
+        <p>
+            Stay informed about upcoming operations,
+            training sessions, and unit announcements.
+        </p>
+    </section>
+
+    <section class="grid-two">
+
+        <article class="panel">
+            <h2>UPCOMING OPERATIONS</h2>
+            <p><strong>Next Event:</strong> Add operation name</p>
+            <p><strong>Date:</strong> Add operation date</p>
+            <p><strong>Time:</strong> Add operation time</p>
+        </article>
+
+        <article class="panel">
+            <h2>ANNOUNCEMENTS</h2>
+            <p>
+              OP SOON
+            </p>
+        </article>
+
+    </section>
+
+   
+<section class="calendar-section">
+
+    <div class="calendar-header">
+        <div>
+            <p class="eyebrow">WARHOUND SCHEDULE</p>
+            <h2>OPERATIONS CALENDAR</h2>
+            <p>Fridays and Saturdays are scheduled operation days.</p>
+        </div>
+
+        <div class="calendar-controls">
+            <button id="previousMonth" type="button">&lt;</button>
+            <button id="nextMonth" type="button">&gt;</button>
+        </div>
+    </div>
+
+    <div class="calendar-panel">
+
+        <h3 id="calendarMonth">Month Year</h3>
+
+        <div class="calendar-grid calendar-weekdays">
+            <div>SUN</div>
+            <div>MON</div>
+            <div>TUE</div>
+            <div>WED</div>
+            <div>THU</div>
+            <div>FRI</div>
+            <div>SAT</div>
+        </div>
+
+        <div id="calendarDays" class="calendar-grid">
+            <!-- JavaScript generates calendar dates here -->
+        </div>
+
+        <div class="calendar-legend">
+            <span class="legend-operation"></span>
+            <span>Scheduled Operation Day</span>
+        </div>
+
+    </div>
+
+</section>
+
+    </section>
+
+    <footer>
+        © <span data-year></span> WARHOUND ARMA UNIT
+    </footer>
+
+</div>
+</main>
+
+</body>
+</html>
